@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Cliente - Taller Roy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#060d14] text-white">
+    <div class="flex items-center justify-center min-h-screen px-4">
+        <!-- Contenedor Principal Centrado -->
+        <div class="flex gap-8 justify-center">
+            <!-- Formulario de Registro -->
+            <div class="bg-gray-800 p-8 rounded-lg shadow-lg w-full max-w-3xl">
+                <h2 class="text-3xl font-bold text-center mb-6">Registrar Cliente</h2>
+                <p class="text-gray-400 text-center mb-6">Ingrese los datos del cliente para registrarlo en el sistema.</p>
+    
+                <form id="formularioCliente1" class="space-y-4" method="POST">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Campos de Texto -->
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="apellidos">Apellidos</label>
+                            <input type="text" id="apellidos" name="apellidos" placeholder="apellidos" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="nombres">Nombres</label>
+                            <input type="text" id="nombres" name="nombres" placeholder="nombres" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="cpostal">Distrito</label>
+                            <select id="cpostal" name="cpostal" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Seleccionar Distrito</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="direccion">Dirección</label>
+                            <input type="text" id="direccion" name="direccion" placeholder="direccion" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="dni">DNI</label>
+                            <input type="text" id="dni" name="dni" placeholder="dni" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Correo Electrónico" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="telefono">Teléfono</label>
+                            <input type="text" id="telefono" name="telefono" placeholder="Teléfono" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="fec_Nac">Fecha de Nacimiento</label>
+                            <input type="datetime-local" id="fec_Nac" name="fec_Nac" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="sexo">Sexo</label>
+                            <select id="sexo" name="sexo" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Seleccionar Sexo</option>
+                                <option value="M">M</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="fec_Registro">Fecha de Registro</label>
+                            <input type="datetime-local" id="fec_Registro" name="fec_Registro" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 mb-1" for="estado_Cliente">Estado</label>
+                            <select id="estado_Cliente" name="estado_Cliente" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Seleccione</option>
+                                <option value="activo">activo</option>
+                            </select>
+                        </div>
+                        <div >
+                            <label class="block text-gray-400 mb-1" for="codigoClientes">Código de verificacion:</label>
+                            <span id="codigoClientes" class="inline-block p-3 rounded bg-gray-700 text-white align-middle "> - </span>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <input type="submit" class="w-full py-3 px-4 bg-blue-600 rounded hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500" value="Confirmar Datos">
+                    </div>
+                </form>
+            </div>
+    
+            <!-- Cuadro Lateral de Datos de Cuenta -->
+            <form id="formularioUsuarioCliente1" class="space-y-4" method="POST">
+             <div class="bg-gray-800 p-8 rounded-lg shadow-lg w-80">
+                <h3 class="text-2xl font-bold text-center mb-4">Datos de Cuenta</h3>
+                <div class="space-y-4">
+                    <label class="block text-gray-400 mb-1" for="codCliente">Código de Verificación</label>
+                    <input type="text" id="codCliente" name="codCliente" placeholder="Ingrese Codigo" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    
+                    <label class="block text-gray-400 mb-1" for="codUsuario">Usuario</label>
+                    <input type="text" id="codUsuario" name="codUsuario" placeholder="Usuario" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    
+                    <label class="block text-gray-400 mb-1" for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Contraseña" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    
+                    <label class="block text-gray-400 mb-1" for="fec_Creacion">Fecha de Creación</label>
+                    <input type="datetime-local" id="fec_Creacion" name="fec_Creacion" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <div>
+                        <label class="block text-gray-400 mb-1" for="estado_Usuario">Estado</label>
+                        <select id="estado_Usuario" name="estado_Usuario" class="w-full p-3 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="">Seleccione</option>
+                            <option value="activo">activo</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mt-6">
+                    <input type="submit" class="w-full py-3 px-4 bg-blue-600 rounded hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500" value="Registrar">
+                </div>
+             </div>
+             
+            </form>
+        </div>
+    </div>
+    
+    
+    <script src="../JAVASCRIPT/nuevoclienteweb.js" type="module"></script>
+    <script src="../JAVASCRIPT/nuevousuarioclienteweb.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+html,body {
+    width: 100%;
+    overflow-x: hidden;
+    
+}
+.top-bar {
+    background-color:  #060d14;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 50px;
+    font-size: 14px;
+}
+body {
+    background-color: #0A1128;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.contact-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-quote {
+    background-color: #0084ff;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.nav-bar {
+    background-color:  #060d14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 50px;
+    border-top: 2px solid cyan ;
+}
+
+.logo {
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+}
+.user-info {
+    margin-left: 10px;
+    color: white;
+    font-size: 1.2rem;
+}
+.logo img {
+    height: 80px;
+}
+
+nav {
+    flex-grow: 1;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+/*hola*/
+.footer {
+    background-color: #0B1724;
+    padding: 40px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-column {
+    width: 22%;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.footer-column h3::after {
+    content: "▸";
+    color: #00AEEF;
+    position: absolute;
+    right: -15px;
+}
+
+.footer-column p, 
+.footer-column a {
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.footer-column a:hover {
+    color: #00A9CE;
+}
+
+.footer .logo img {
+    width: 180px;
+    margin-bottom: 10px;
+}
+
+.footer .clients img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    margin: 5px;
+    border-radius: 5px;
+}
+.bottom-bar {
+    background-color: #00A9CE;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.bottom-bar a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+h3 {
+    color: #64ffda;
+    margin-bottom: 0.5rem;
+}
+/*hola2*/
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    background-color: #0A192F;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 0 auto; /* Centra el contenedor en la página */
+}
+
+.left-section {
+    background-color: #007D8F;
+    padding: 30px;
+    width: 40%;
+    text-align: center;
+    border-radius: 15px 0 0 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-section h3 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.left-section p {
+    margin-top: 20px;
+}
+
+.logo1 {
+    margin: 20px 0;
+   
+}
+.logo1 img {
+    display: block;
+    margin: 0 auto; /* Centra el logo */
+    width: 200px; /* Ajusta el tamaño según necesites */
+}
+.right-section {
+    padding: 30px;
+    width: 60%;
+    background-color: #0A1128;
+    border-radius: 0 15px 15px 0;
+}
+
+.right-section h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.right-section p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.highlight {
+    color: #00C8FF;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.list-item::before {
+    content: '◆';
+    color: #00C8FF;
+    margin-right: 10px;
+}
+
+/*siguiente*/
+.container3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.card1 {
+    background-color: #16243a;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+}
+
+.card1 img {
+    width: 80px;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+strong {
+    font-weight: bold;
+}
+/*banner*/
+.banner {
+    background: #00A9CE;
+    padding: 30px 0;
+    position: relative;
+    text-align: center;
+}
+
+.banner::before,
+.banner::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background-size: 20px 20px;
+}
+
+.banner::before {
+    top: 0;
+    background-image: linear-gradient(135deg, #0a192f 25%, transparent 25%), 
+                      linear-gradient(225deg, #0a192f 25%, transparent 25%);
+    background-position: 0 0, 10px 10px;
+}
+
+.banner::after {
+    bottom: 0;
+    background-image: linear-gradient(135deg, transparent 25%, #0a192f 25%), 
+                      linear-gradient(225deg, transparent 25%, #0a192f 25%);
+    background-position: 0 0, 10px 10px;
+}
+
+.banner-button {
+    background: none;
+    border: 2px solid white;
+    color: white;
+    font-size: 18px;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+/*card2*/
+.container3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card3 {
+    background-color: #1b263b;
+    border: 1px solid #324a63;
+    border-radius: 8px;
+    width: 350px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.card3:hover {
+    transform: scale(1.05);
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #bbb;
+}
+
+.subtitle {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.quality {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #00d4ff;
+}
+
+.btn3 {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #00d4ff;
+    color: #0d1b2a;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn3:hover {
+    background-color: #008db3;
+}
+
+.image3 {
+    margin: 20px 0;
+}

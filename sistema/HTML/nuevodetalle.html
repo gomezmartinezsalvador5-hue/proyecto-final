@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM - IndexedDB</title>
+   
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="d-flex min-vh-100">
+       
+        <aside class="p-3" style="width: 385px; background-image: url('../CSS/productos.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+            <div class="text-center">
+                <img src="../CSS/imagen2.jpeg" alt="Logo de la empresa" class="img-fluid mt-2" style="max-height: 120px;">
+            </div>
+            <p class="mt-4 h5 text-white text-center">Administra tus Detalles Pedidos</p>
+            <nav class="mt-3">
+             <div class="d-flex justify-content-center">
+  <a href="detallepedido.html" class="btn btn-primary">Detalle Pedido</a>
+</div>
+
+
+            </nav>
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="flex-grow-1 p-4">
+            <h2 class="text-center mb-4" style="font-family: 'Playfair Display', serif;">Registrar Nuevo Detalle</h2>
+
+            <div class="card shadow-sm mx-auto" style="max-width: 700px;">
+                <div class="card-body">
+                   <form id="formulariodetalle1" class="bg-white p-3 row g-3" method="POST">
+    <!-- Numero Pedido -->
+    <div class="col-md-6 mb-3">
+        <label for="numPedido" class="form-label fw-bold">Número Pedido</label>
+        <select 
+            id="numPedido" 
+            name="numPedido" 
+            class="form-select" 
+            required
+        >
+            <option value="">Seleccionar Pedido</option>
+            <!-- Aquí se llenarán las opciones dinámicamente -->
+        </select>
+    </div>
+
+    <!-- Producto -->
+    <div class="col-md-6 mb-3">
+        <label for="codProducto" class="form-label fw-bold">Producto</label>
+        <select 
+            id="codProducto" 
+            name="codProducto" 
+            class="form-select" 
+            required
+        >
+            <option value="">Seleccionar producto</option>
+            <!-- Aquí se llenarán las opciones dinámicamente -->
+        </select>
+    </div>
+
+    <!-- Tipo Material -->
+    <div class="col-md-6 mb-3">
+        <label for="codTipoMaterial" class="form-label fw-bold">Tipo Material</label>
+        <select 
+            id="codTipoMaterial" 
+            name="codTipoMaterial" 
+            class="form-select" 
+            required
+        >
+            <option value="">Seleccionar TipoMaterial</option>
+            <!-- Aquí se llenarán las opciones dinámicamente -->
+        </select>
+    </div>
+
+    <!-- Cantidad -->
+    <div class="col-md-6 mb-3">
+        <label for="cantidad" class="form-label fw-bold">Cantidad</label>
+        <input 
+            type="number" 
+            id="cantidad" 
+            name="cantidad" 
+            class="form-control" 
+            placeholder="Cantidad"
+        >
+    </div>
+
+    <!-- Precio Unitario -->
+    <div class="col-md-6 mb-3">
+        <label for="precioUnitario" class="form-label fw-bold">Precio Unitario</label>
+        <input 
+            type="number" 
+            step="0.01" 
+            id="precioUnitario" 
+            name="precioUnitario" 
+            class="form-control" 
+            placeholder="Precio Unitario"
+        >
+    </div>
+
+    <!-- Botón -->
+    <div class="col-12">
+        <input 
+            type="submit" 
+            class="btn btn-teal w-100 text-uppercase fw-bold mt-3" 
+            style="background-color: #0d9488; color: white;" 
+            value="Agregar Detalle"
+        >
+    </div>
+
+    <!-- Datos seleccionados -->
+    <div class="col-12 mt-4">
+        <p><strong>NumPedido Seleccionado:</strong> <span id="numPedidoSeleccionada">-</span></p>
+        <p><strong>Producto Seleccionado:</strong> <span id="productoSeleccionada">-</span></p>
+        <p><strong>TipoMaterial Seleccionado:</strong> <span id="tipomaterialSeleccionada">-</span></p>
+    </div>
+</form>
+
+
+                </div>
+            </div>
+        </main>
+    </div>
+    
+<script src="../JAVASCRIPT/nuevodetalle.js" type="module"></script></body>
+</html>

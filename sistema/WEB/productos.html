@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TALLER ROY</title>
+    <link rel="stylesheet" href="../CSS/style4.css">
+    <link rel="stylesheet" href="../CSS/tailwind.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    <div class="top-bar">
+        <div class="contact-container">
+            <span>📞 (01) 244 8888</span>
+            <span>📱 961 111 122</span>
+            <span>✉ ventas@tallerroy.com</span>
+           
+            <a href="iniciarsesion.html" class="btn-quote">
+                Iniciar Sesión
+            </a>
+        </div>
+    </div>
+  
+    <header class="nav-bar">
+        <div class="logo">
+            <img src="../CSS/logotaller.jpeg" alt="TALLER ROY">
+        </div>
+        <div class="user-info">
+            <span id="user-name" class="text-white"></span>
+
+             <!-- Carrito aquí -->
+             <a href="carrito.html">
+                <i class="fa fa-shopping-cart"></i> 
+                <span id="contador-carrito">0</span>
+              </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Quiénes Somos</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+   
+    <div class="container1">
+        <aside class="sidebar">
+            <div class="search-box">
+                <input type="text" placeholder="Buscar Productos" />
+            </div>
+            <h3>FILTRAR CATEGORÍAS</h3>
+            <ul class="category-list">
+                <li><a href="#">Mostrar Todos</a></li>
+                <li>Pernos
+                    <ul>
+                        <li><a href="#">Pernos Hexagonales</a></li>
+                        <li><a href="#">Pernos Allen</a></li>
+                    </ul>
+                </li>
+                <li>Tuercas
+                    <ul>
+                        <li><a href="#">Tuercas Hexagonales</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Arandelas</a></li>
+                <li>Tornillos
+                    <ul>
+                        <li><a href="#">T. Autorroscantes</a></li>
+                        <li><a href="#">T. Autoperforantes</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Stove Bolt</a></li>
+                <li><a href="#">Varillas</a></li>
+                <li><a href="#">Abrazaderas</a></li>
+                <li>Productos Afines
+                    <ul>
+                        <li><a href="#">Pasadores</a></li>
+                        <li><a href="#">Remaches</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Sin categoría</a></li>
+            </ul>
+        </aside>
+    
+        <div class="grid" id="listado-clientes">
+            <!-- Los productos se cargarán aquí -->
+        </div>
+    </div>
+    <footer>
+        <div class="footer">
+            <!-- Logo e Información -->
+            <div class="footer-column">
+                <div class="logo">
+                    <img src="../CSS/logotaller.jpeg" alt="IMDIPSA Logo">
+                </div>
+                <p>Somos una empresa conformada por un equipo de profesionales con amplia trayectoria en el rubro de fijación y sujeción.</p>
+            </div>
+
+           
+            <div class="footer-column">
+                <h3>Link de Interés</h3>
+                <a href="#">Quienes somos</a>
+                <a href="#">Catalogo de Productos</a>
+                <a href="#">Contáctenos</a>
+                <a href="#">Comprobante Electrónico</a>
+                <a href="#">Reclamos y Sugerencias</a>
+                <a href="#">Política de Privacidad</a>
+            </div>
+
+          
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <p><i class="fa-solid fa-map-marker-alt"></i> Mz. "D" Lote 13, Asoc. Ojibwa, Lima - Perú</p>
+                <p><i class="fa-solid fa-phone"></i> (01) 244 8888</p>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:ventas@imdipsa.com.pe">ventas@imdipsa.com.pe</a></p>
+                <p><i class="fa-solid fa-globe"></i> <a href="https://www.imdipsa.com.pe">www.imdipsa.com.pe</a></p>
+            </div>
+
+            
+        </div>
+        <div class="bottom-bar">
+            <p>COPYRIGHT © 2023 IMDIPSA Perú | 
+                <a href="#">QUIENES SOMOS</a> | 
+                <a href="#">PRODUCTOS</a> | 
+                <a href="#">SERVICIOS</a> | 
+                <a href="#">CONTACTO</a>
+            </p>
+        </div>
+    </footer>
+
+   
+    <script src="../JAVASCRIPT/insertarproductoweb.js" type="module"></script>
+</body>
+</html>

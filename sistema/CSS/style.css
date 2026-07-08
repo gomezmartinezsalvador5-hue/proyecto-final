@@ -1,0 +1,18 @@
+.background-image {
+    background-image: url('../css/usuariotaller.jpg'); /* Asegúrate de que la ruta sea correcta */
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* Asegura que el contenedor ocupe toda la altura de la ventana */
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.5); /* Fondo oscuro semitransparente */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text-white-custom {
+    color: #ffffff; /* Color blanco */
+}

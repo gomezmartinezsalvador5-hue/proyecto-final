@@ -1,0 +1,59 @@
+.colorAside {
+    background-color: rgb(1, 16, 23);
+}
+button {
+    transition: background-color 0.3s ease-in-out;
+    border-radius: 0.5rem;
+}
+
+/* Hover en el botón de menú */
+button:hover {
+    background-color: #1abc9c; /* Un verde claro para hover */
+}
+
+/* Submenús */
+#submenu, #submenu-2, #submenu-3 {
+    transition: all 0.4s ease-in-out; /* Transición suave para la apertura */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+}
+
+#submenu a, #submenu-2 a, #submenu-3 a {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Divisiones suaves */
+    padding-left: 10px;
+}
+
+#submenu a:last-child, #submenu-2 a:last-child, #submenu-3 a:last-child {
+    border-bottom: none; /* El último elemento no lleva borde */
+}
+
+#submenu a:hover, #submenu-2 a:hover, #submenu-3 a:hover {
+    color: #f1c40f; /* Un amarillo para destacar el hover */
+    background-color: #16a085;
+    padding-left: 15px; /* Pequeño efecto de desplazamiento al hacer hover */
+}
+
+/* Mejora de la apariencia de los íconos del menú */
+svg {
+    transition: transform 0.3s ease;
+}
+
+button:hover svg {
+    transform: rotate(180deg); /* Animación de rotación en el ícono */
+}
+.texto-elegante {
+    font-family: 'Playfair Display', serif; /* O 'Merriweather', serif */
+    font-weight: 700; /* Negrita */
+    font-size: 1.5rem; /* Tamaño más grande para destacar */
+    color: white; /* Mantener el color blanco */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Sombras suaves para un efecto más elegante */
+    letter-spacing: 0.05rem; /* Espaciado ligero entre letras */
+}
+.texto-elegantes {
+    font-family: 'Playfair Display', serif; /* O la fuente que prefieras */
+    font-weight: 700; /* Negrita */
+    font-size: 2rem; /* Ajustar tamaño */
+    color: #2C3E50; /* Puedes ajustar el color del texto */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Sombra suave */
+    letter-spacing: 0.05rem; /* Espaciado entre letras */
+}
